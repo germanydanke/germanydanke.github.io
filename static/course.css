@@ -3,3 +3,5 @@
 .result-list{max-height:none;overflow:visible}.pages{display:flex;align-items:center;justify-content:space-between;gap:6px;margin-top:8px;font-size:.85rem}.pages:empty{display:none}.pages button{border:1px solid var(--line);background:#fff;color:var(--forest);border-radius:6px;padding:6px 9px;font-weight:750}.pages button:disabled{opacity:.55}
 
 .model-text { white-space: pre-wrap; overflow-wrap: anywhere; }
+
+.footer-links{display:flex;flex-wrap:wrap;gap:.35rem 1rem}
