@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://germanydanke.github.io/sitemap.xml
